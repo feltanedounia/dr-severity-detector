@@ -67,12 +67,7 @@ streamlit run app/app.py
 
 ## Results
 
-_(Fill in after training: accuracy, quadratic weighted kappa, per-class F1, confusion matrix screenshot.)_
 
 ## Limitations
 
-_(Fill in honestly: dataset size/diversity, generalization to different camera types, not a certified diagnostic tool, etc.)_
 
-## Author
-
-doun — UnivaBio Hackathon submission
